@@ -1,0 +1,52 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Tue, 08 Dec 2026 13:06:59 +0000
+Description: LTBox current release
+Label: LTBox
+Origin: LTBox
+Suite: stable
+Version: 3.3.7
+MD5Sum:
+ 89e36fa086dc1358295866355aa98031              190 Release
+ 4523a328a8439550c0fbcd6ee5a6a35a              889 main/binary-amd64/Packages
+ 97faf5d3c72050dc0fceb06c01964b9b              599 main/binary-amd64/Packages.gz
+ 7f4218fe6a68a38725f8edc124f545b0              889 main/binary-arm64/Packages
+ f5a03eff405ec3c51a1dd7c3cfbcf5ee              598 main/binary-arm64/Packages.gz
+SHA1:
+ 27f725adeb7e354bf1aa3e13e37e0014f756a330              190 Release
+ 594d6c5edad9075e3b6a4ca044912874ca8bfa60              889 main/binary-amd64/Packages
+ 1f52dba6c621640c85079459a54f1bc5d07717b3              599 main/binary-amd64/Packages.gz
+ 62a305db24dcdee823201c1b8910c2416ee6d2d5              889 main/binary-arm64/Packages
+ d2a84fdd591481c422598b7a8c61899a6782da0a              598 main/binary-arm64/Packages.gz
+SHA256:
+ 93b3fa5b5ded81dbb8f1ce533e55a58353442824f77858dc0036c24e3d44e242              190 Release
+ d8ff8dbcf2908abb19019e1a80b01099f90e4487e02b4f268a2da3cd044d839d              889 main/binary-amd64/Packages
+ 9459519dbe24923dbe9fc7a7c0452d67e96cb56663702e03ea728ff493c7fe5e              599 main/binary-amd64/Packages.gz
+ d05c289f4c4065800dbd701c1a8b971dd29a442207e2598c7370e9c5a54e8dd1              889 main/binary-arm64/Packages
+ aea4a2ae19551b0c856951ca3fb69afb3d3a4fdd6f76c5328f22e07c30f8f37e              598 main/binary-arm64/Packages.gz
+SHA512:
+ f06c29eee61664430923b00873797f2fde3ec07e305430813566cd0df69914b6499bf4a0dd3cb4c1bcc4a3bf38117f2600b54b8bd859f6afc0d0483bd807aed7              190 Release
+ 9df98943ba033c0313a01a9955ed39081f3e77b0b7defd99ab78f56f8293ca3ea4982f9d7a30bc014b7c987ceb68c00b95a84016ad0d196d9cbbf0ea58b1e9d1              889 main/binary-amd64/Packages
+ 006d5c320d4415efe5974314bf12c2eeaa5855457d3c2ab5c6918ebc2d5109b7eb6c100760b6e9142790a10f64023d58567b55ad61c800e40a851c72dcc9a860              599 main/binary-amd64/Packages.gz
+ 0b7ef23d16a092e13e68af427fb558c0b6be87cb46aa414ff70be928b6bb83c7941d8eaa2089f30007f56972473fe62a8720ec090d64b21c93bae29bf01413be              889 main/binary-arm64/Packages
+ cc2b15d631a06520e17f3d8532b5d4150d1b8f73ecbb66d0d3a009a7f7fbc94e7eb7155f84dec65d95318ec9ba5f5c1c25d2d9ee949562f00c0eb45655d89e81              598 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCAAdFiEEJ99Z/yEZiW4eLeHP63J6NHu1+94FAmsYAPMACgkQ63J6NHu1
++96h8g/9GrZ9Ebes6FdfjOAXIBjuWB8SQS61G5xaCnBR8mo6TT2TnoYdlFutYe5f
+QjjoI5ooXsckoW5Hic+5AYVuSBpko7TCCn2iAv8Tj28ESWRLJbJOC2c/VFfYLxDQ
+zY/PKl6fTqAbR9JT6MPDU7zcpzsKw27m067KtLy3aM59TAh06c5ktvb4WC0VBQpN
+mq8KmeAvRBATQmmrZ0CgtgmG7+lubnIIx3RoSiBPjIqwykcHRU8Oor1Z0nR8WyDK
+cHTkTmQLM8GwNnZBEHZMgyVclqb+QJQcFuG5uh6/zLs7up4CCoEaxYAjcfTNRFB1
+UvoDOyh8Lokb4xmAPnZ2HmQOPBnUm4gsiMvAv0we1dQH56GEE68h0r99dQp3+nO/
+11WsY1H2se26q/Zjk/Uysc5H6ut/O/vZoVbPIpa6HAu1777pHws76hl9qT0SQDg1
+0i5b8K7Uwr4HRL1XwHKz0CRI0SGqQloPs7Z6rGUG1aAIPCPFh9U3jWBY9Mj8eDik
+fTqiNBTRg+fdtGuTQ6ncIZvLwpl7t15dl9nNKZUC6+2VnODYZbPuywgDGu82kyrk
+4SZYOZeWGzs423K9XSRyO0lEEsJFGFJ4B/KxuXAxO+GRAEOuXkfdYMeMw2h6TGF2
+wQ5WviufrKGvBAAoMJBpI1YHDtsZOXxaiHVHlParu7iH3aeZ/lg=
+=uekw
+-----END PGP SIGNATURE-----

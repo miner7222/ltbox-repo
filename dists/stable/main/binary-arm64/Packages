@@ -1,0 +1,18 @@
+Package: ltbox
+Architecture: arm64
+Version: 3.3.7-1
+Priority: optional
+Section: utils
+Maintainer: miner7222 <16506343+miner7222@users.noreply.github.com>
+Installed-Size: 36625
+Depends: libc6, libfontconfig1, libudev1, libusb-1.0-0, libwayland-client0, libxcb1, libxcb-render0, libxcb-shape0, libxcb-xfixes0, libxkbcommon0, libxkbcommon-x11-0
+Filename: pool/main/l/ltbox/ltbox_3.3.7_arm64.deb
+Size: 19009234
+MD5sum: 52d786c4c2625d2ad8a916c1e6d13a53
+SHA1: 935b8455dc36e834b6a36c69685386eb6916a884
+SHA256: a720d6a1ab01cc48a8cb8bbb201ef3aac83172e85a177c549801187d7992d252
+SHA512: ef42cb3de04523c76a254006a8c2fd152608d141bbae1e12aaf97f68676182784c9abbbb48ff6a8f3e8fba06d1e739981394644d6b405c025252b40a40db2fab
+Homepage: https://github.com/miner7222/LTBox
+Description: Lenovo tablet firmware, root, and EDL toolkit.
+ LTBox provides guided region conversion, rooting, and Qualcomm EDL flashing.
+

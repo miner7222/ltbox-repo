@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LTBox Linux repositories</title>
+</head>
+<body>
+  <main>
+    <h1>LTBox Linux repositories</h1>
+    <p>This site contains only the current LTBox release, <strong>v3.3.7</strong>. Older packages remain available on the <a href="https://github.com/miner7222/LTBox/releases">GitHub Releases page</a>.</p>
+    <p>The LTBox repository key signs APT release metadata, YUM repository metadata, and the RPM packages. The same public key is available at the stable <a href="ltbox-repo.asc">ltbox-repo.asc</a> URL. Its OpenPGP fingerprint is <code>27DF59FF2119896E1E2DE1CFEB727A347BB5FBDE</code>.</p>
+
+    <h2>Debian and Ubuntu (APT)</h2>
+    <pre><code>sudo install -d -m 0755 /etc/apt/keyrings
+curl -fsSL https://miner7222.github.io/ltbox-repo/ltbox-repo.asc | sudo tee /etc/apt/keyrings/ltbox-repo.asc &gt;/dev/null
+echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/ltbox-repo.asc] https://miner7222.github.io/ltbox-repo stable main" | sudo tee /etc/apt/sources.list.d/ltbox.list &gt;/dev/null
+sudo apt update
+sudo apt install ltbox</code></pre>
+
+    <h2>Fedora (DNF)</h2>
+    <pre><code>sudo rpm --import https://miner7222.github.io/ltbox-repo/ltbox-repo.asc
+cat &lt;&lt;'EOF' | sudo tee /etc/yum.repos.d/ltbox.repo &gt;/dev/null
+[ltbox]
+name=LTBox
+baseurl=https://miner7222.github.io/ltbox-repo/yum/$basearch
+enabled=1
+gpgcheck=1
+repo_gpgcheck=1
+gpgkey=https://miner7222.github.io/ltbox-repo/ltbox-repo.asc
+EOF
+sudo dnf install ltbox</code></pre>
+  </main>
+</body>
+</html>
